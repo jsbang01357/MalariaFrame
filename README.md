@@ -1,5 +1,28 @@
 # MalariaFrame
 
+[공개 사이트 열기](https://malaria.jisong.dev/) · [다른 프로젝트 보기](https://jisong.dev/projects/?github=1)
+
+**사용 예시**
+
+가상 사례 입력 → 검사 단계 확인 → 근거 문서 대조
+
+**자료 출처**
+
+질병관리청의 말라리아 진료가이드 제3판을 기반으로 합니다. 공개 데모에는 가상 사례만 사용하세요.
+
+<details>
+<summary>로컬에서 실행하기</summary>
+
+저장소 루트에서 아래 명령을 실행한 다음 [로컬 화면](http://127.0.0.1:8080/)을 엽니다.
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/uvicorn api_server:app --host 127.0.0.1 --port 8080
+```
+
+</details>
+
 MalariaFrame은 1차 의료기관에서 발열 환자의 말라리아 가능성을 놓치지 않고, 검사 후속 조치와 체중 기반 치료 후보를 한 흐름으로 확인하기 위한 **의료진용 오픈소스 임상 의사결정 보조 도구**입니다.
 
 기준 문서는 질병관리청이 2026년 3월 30일 공개한 [말라리아 진료가이드(제3판)](https://www.kdca.go.kr/bbs/kdca/55/306119/download.do)입니다.
