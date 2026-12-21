@@ -72,6 +72,7 @@ tests/js/
 └── run_malaria_engine_test.mjs
 docs/
 └── clinical-rules.md     # 근거, 적용 범위, 검토 필요 항목
+output/briefing/          # 질병관리청 브리핑 PDF·PPTX
 api_server.py             # 정적 파일과 health endpoint 제공
 ```
 
@@ -85,6 +86,10 @@ api_server.py             # 정적 파일과 health endpoint 제공
 - 질병관리청/감염내과/약제부의 최종 규칙 검수
 
 자세한 근거와 보수적 처리 원칙은 [임상 규칙 문서](docs/clinical-rules.md)를 참고하세요.
+
+## 브리핑 자료
+
+질병관리청 브리핑용 발표 자료(2026-07)는 [`output/briefing/`](output/briefing/)에 PDF와 PPTX로 있습니다.
 
 ## 라이선스와 출처
 
