@@ -221,6 +221,7 @@ a { color: inherit; }
   border-radius: 4px;
   outline: none;
 }
+.field input:focus-visible, .field select:focus-visible { outline: 2px solid var(--teal-700); outline-offset: 1px; }
 .field input:focus, .field select:focus { border-color: var(--teal-600); box-shadow: 0 0 0 2px rgba(21,121,138,.12); }
 .field select:disabled, .field input:disabled { color: var(--slate-500); background: var(--slate-100); }
 .input-unit { position: relative; }
